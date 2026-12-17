@@ -13,7 +13,12 @@
 
 <br>
 
-<img src="docs/cover.webp" alt="3D 推币机与金色火车视觉预览" width="720">
+<img src="docs/demo.gif" alt="3D 推币机实机演示：摆头投币、PhysX 5.12 金币堆叠碰撞、转盘开奖与环绕专列推进" width="640"><br>
+<sub><b>实机演示</b> · 摆头投币 → PhysX 5.12 刚体堆叠推进 → A 奖表转盘开奖 → 专列前进与金币入袋</sub>
+
+<br><br>
+
+<img src="docs/cover.webp" alt="3D 推币机与金色火车视觉预览" width="640">
 
 </div>
 
